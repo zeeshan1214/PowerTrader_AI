@@ -4686,6 +4686,8 @@ class PowerTraderHub(tk.Tk):
 
             try:
                 import requests  # for the 'Test credentials' button
+import utils.transport
+import utils.session
             except Exception:
                 requests = None
 
